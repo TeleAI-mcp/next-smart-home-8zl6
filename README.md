@@ -1,2 +1,3 @@
-# next-smart-home-8zl6
-Automated issue comment bot repository
+# Next Smart Home 8Zl6
+
+Automated issue comment bot repository.
